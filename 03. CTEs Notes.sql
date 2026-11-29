@@ -35,7 +35,7 @@ SELECT *
 FROM CTE
 WHERE Total_Order > 1000;
 
--- Why do we use CTEs?
+-- Why do we use CTE?
 -- Improve readability
 -- Break complex queries into steps
 -- Reuse intermediate results
