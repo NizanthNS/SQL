@@ -18,7 +18,7 @@ The goal of this repository is to strengthen SQL fundamentals, explore advanced 
 ## 📂 Repository Structure
 
 ```text
-Demo_SQL/
+SQL/
 │── D001.sql
 │── D002.sql
 │── D003.sql
